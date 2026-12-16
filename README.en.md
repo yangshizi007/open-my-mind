@@ -1,0 +1,142 @@
+[简体中文](README.md) | **English**
+
+<p align="center">
+  <img src="assets/cover.webp" alt="OPEN MY MIND · Jimmy" width="100%">
+</p>
+
+# Open My Mind
+
+[Monthly archives](#monthly-archive-overview) · [Timeline](#cognition-timeline) · [Topics](#topic-index) · [Bets & revisions](PREDICTIONS.en.md) · [X · 加密刘](https://x.com/jiamiliu007)
+
+> I want to leave a complete record of how I understand a changing world. Not to prove that I am right, but to see how my thinking evolves, step by step.
+
+## Monthly archive overview
+
+- **[December 2026](archives/en/2026-12.md)** · 10 articles — AI tools and emerging business opportunities, on-chain finance, robotics data, a framework for complex industries, and the practice of maintaining this archive.
+- **[November 2026](archives/en/2026-11.md)** · 5 articles — Institutional tokenization and cross-border settlement, originality and independent judgment in the age of AI, and the launch of this archive.
+- **[October 2026](archives/en/2026-10.md)** · 1 article — Agent-driven trading and the lasting value of ordinary people.
+
+## Featured thoughts
+
+### [The moat of general-purpose agents is shifting](archives/en/2026-12.md#2026-12-16-13)
+
+<sub>2026-12-16 · AI & Industry</sub>
+
+[![Similar free AI assistants are ignored while crowds compete for the key to an exclusive archive.](assets/illustrations/2026-12-16-13.webp)](archives/en/2026-12.md#2026-12-16-13)
+
+The capabilities of general-purpose agents are rapidly converging.
+
+### [Exporting tokens could accelerate real-world asset adoption](archives/en/2026-12.md#2026-12-16-14)
+
+<sub>2026-12-16 · On-chain Finance</sub>
+
+[![Digitally delivered service exports in 2024 were around $741 billion in the United States and $221 billion in China.](assets/illustrations/en/2026-12-16-14.webp)](archives/en/2026-12.md#2026-12-16-14)
+
+Exporting tokens may accelerate the development of real-world assets (RWA), rather than growth coming from imports and exports of physical products.
+
+### [Stablecoins could change cross-border settlement](archives/en/2026-11.md#2026-11-23-04)
+
+<sub>2026-11-23 · On-chain Finance</sub>
+
+[![In 2024, 86% of estimated cross-border stablecoin flows involved emerging market and developing economies, versus approximately 15% of SWIFT customer flows.](assets/illustrations/en/2026-11-23-04.webp)](archives/en/2026-11.md#2026-11-23-04)
+
+If most countries become accustomed to paying and settling with stablecoins, could this create obstacles for China’s import and export industries?
+
+**More selected articles**
+
+- [Multi-bot and multi-process architectures may both be transitional](archives/en/2026-12.md#2026-12-11-08)
+- [Arbitrage opportunities for ordinary people shrink as markets mature](archives/en/2026-12.md#2026-12-15-12)
+- [Turning a real need into an open-source tool](archives/en/2026-12.md#2026-12-17-15)
+- [Maintaining a personal cognition archive over time](archives/en/2026-12.md#2026-12-17-16)
+
+---
+
+## Cognition timeline
+
+### December 2026 · [Full archive](archives/en/2026-12.md)
+
+- `12-17` [Maintaining a personal cognition archive over time](archives/en/2026-12.md#2026-12-17-16)
+- `12-17` [Turning a real need into an open-source tool](archives/en/2026-12.md#2026-12-17-15)
+- `12-16` [Exporting tokens could accelerate real-world asset adoption](archives/en/2026-12.md#2026-12-16-14)
+- `12-16` [The moat of general-purpose agents is shifting](archives/en/2026-12.md#2026-12-16-13)
+- `12-16` [Arbitrage opportunities for ordinary people shrink as markets mature](archives/en/2026-12.md#2026-12-15-12)
+- `12-15` [Let content create traffic, not traffic create traffic](archives/en/2026-12.md#2026-12-15-18)
+- `12-15` [Physical-world data may become a strategic resource](archives/en/2026-12.md#2026-12-15-11)
+- `12-14` [Six questions for studying changes in an industry](archives/en/2026-12.md#2026-12-14-10)
+- `12-11` [The migration of airdrop hunters is a cycle signal](archives/en/2026-12.md#2026-12-11-17)
+- `12-11` [Multi-bot and multi-process architectures may both be transitional](archives/en/2026-12.md#2026-12-11-08)
+
+### November 2026 · [Full archive](archives/en/2026-11.md)
+
+- `11-23` [Open my mind](archives/en/2026-11.md#2026-11-23-06)
+- `11-23` [Original creators may face a new cost of proving authenticity](archives/en/2026-11.md#2026-11-23-05)
+- `11-23` [Stablecoins could change cross-border settlement](archives/en/2026-11.md#2026-11-23-04)
+- `11-21` [Do not hand your judgment over to AI](archives/en/2026-11.md#2026-11-21-03)
+- `11-16` [Bringing institutions on-chain is about expanding distribution](archives/en/2026-11.md#2026-11-16-02)
+
+### October 2026 · [Full archive](archives/en/2026-10.md)
+
+- `10-28` [What will ordinary people still have to offer when agents trade?](archives/en/2026-10.md#2026-10-28-01)
+
+---
+
+## Topic index
+
+<details>
+<summary><b>AI & Industry</b> · 5 articles</summary>
+
+- [The moat of general-purpose agents is shifting](archives/en/2026-12.md#2026-12-16-13)
+- [Let content create traffic, not traffic create traffic](archives/en/2026-12.md#2026-12-15-18)
+- [Multi-bot and multi-process architectures may both be transitional](archives/en/2026-12.md#2026-12-11-08)
+- [Original creators may face a new cost of proving authenticity](archives/en/2026-11.md#2026-11-23-05)
+- [What will ordinary people still have to offer when agents trade?](archives/en/2026-10.md#2026-10-28-01)
+
+</details>
+
+<details>
+<summary><b>On-chain Finance</b> · 4 articles</summary>
+
+- [Exporting tokens could accelerate real-world asset adoption](archives/en/2026-12.md#2026-12-16-14)
+- [The migration of airdrop hunters is a cycle signal](archives/en/2026-12.md#2026-12-11-17)
+- [Stablecoins could change cross-border settlement](archives/en/2026-11.md#2026-11-23-04)
+- [Bringing institutions on-chain is about expanding distribution](archives/en/2026-11.md#2026-11-16-02)
+
+</details>
+
+<details>
+<summary><b>Personal Cognition</b> · 4 articles</summary>
+
+- [Maintaining a personal cognition archive over time](archives/en/2026-12.md#2026-12-17-16)
+- [Six questions for studying changes in an industry](archives/en/2026-12.md#2026-12-14-10)
+- [Open my mind](archives/en/2026-11.md#2026-11-23-06)
+- [Do not hand your judgment over to AI](archives/en/2026-11.md#2026-11-21-03)
+
+</details>
+
+<details>
+<summary><b>Robotics</b> · 1 articles</summary>
+
+- [Physical-world data may become a strategic resource](archives/en/2026-12.md#2026-12-15-11)
+
+</details>
+
+<details>
+<summary><b>Business & Entrepreneurship</b> · 2 articles</summary>
+
+- [Turning a real need into an open-source tool](archives/en/2026-12.md#2026-12-17-15)
+- [Arbitrage opportunities for ordinary people shrink as markets mature](archives/en/2026-12.md#2026-12-15-12)
+
+</details>
+
+---
+
+## About this project
+
+This is not a news digest or investment advice. These articles come from my everyday conversations and reflections, preserving the core ideas while developing them into independent entries. As my thinking changes, older views remain and new ones are appended in chronological order. When a view is testable, I record my bet and what would change my mind. No artificial predictions for every entry. The English edition is a translation of the Chinese archive, with the same dates and record IDs.
+
+- [Bets, falsification & revisions](PREDICTIONS.en.md)
+- [Interactive timeline](index.en.html) (download the repository and open locally)
+- [Archive data](records.en.json)
+- [Editorial and maintenance rules](MAINTENANCE.en.md)
+
+<p align="center"><sub>Just be better than yesterday.</sub></p>

@@ -13,7 +13,10 @@
     "illustration": "assets/illustrations/2026-10-28-01.webp",
     "illustration_alt": "狂奔的交易机器人与跑得筋疲力尽的人，收费闸口旁的人却不必参加竞速。",
     "illustration_kind": "satire",
-    "illustration_after": 2
+    "illustration_after": 2,
+    "bet": "我押的是通用 Agent 普及后，单靠执行速度和公开信息差产生的价值会下降",
+    "falsification": "如果普通人仅凭通用 Agent 的速度及公开信息仍能长期获得稳定优势，我就重新判断",
+    "bet_added_on": "2026-12-17"
   },
   {
     "id": "2026-11-16-02",
@@ -29,7 +32,10 @@
     "illustration": "assets/illustrations/2026-11-16-02.webp",
     "illustration_alt": "同一批传统金融资产，一扇旧窗口和一扇面向更多买家的新窗口。",
     "illustration_kind": "satire",
-    "illustration_after": 1
+    "illustration_after": 1,
+    "bet": "我押的是机构上链的长期价值来自新增买家和真实流动性，而不只是资产映射规模",
+    "falsification": "如果上链规模持续增长却没有带来新增买家、成交或结算改善，我就重看这个判断",
+    "bet_added_on": "2026-12-17"
   },
   {
     "id": "2026-11-21-03",
@@ -63,7 +69,10 @@
     "illustration_kind": "data",
     "illustration_after": 1,
     "illustration_source": "https://www.elibrary.imf.org/view/journals/087/2026/021/article-A001-en.xml",
-    "illustration_note": "来源：IMF（2026），图 1 第 3 栏。各渠道自身流量占比；稳定币为估算跨境链上转移（不含 DeFi），并非贸易结算额。SWIFT 为约数。"
+    "illustration_note": "来源：IMF（2026），图 1 第 3 栏。各渠道自身流量占比；稳定币为估算跨境链上转移（不含 DeFi），并非贸易结算额。SWIFT 为约数。",
+    "bet": "我押的是如果海外贸易结算越来越依赖稳定币，国内企业对合规跨境结算试点的需求会增加",
+    "falsification": "如果稳定币增长长期停留在加密交易而非实际贸易，或传统支付体系已充分满足新增需求，我就重看这个判断",
+    "bet_added_on": "2026-12-17"
   },
   {
     "id": "2026-11-23-05",
@@ -79,7 +88,10 @@
     "illustration": "assets/illustrations/2026-11-23-05.webp",
     "illustration_alt": "真正的作者被迫接受真实性检查，而戴着假胡子的机器人轻易通过。",
     "illustration_kind": "satire",
-    "illustration_after": 2
+    "illustration_after": 2,
+    "bet": "我押的是原创者将越来越多地用手稿、时间戳或创作过程证明真实性",
+    "falsification": "如果平台和读者能够稳定地依据内容价值判断作品，且作者不必额外举证，就说明我高估了这个问题",
+    "bet_added_on": "2026-12-17"
   },
   {
     "id": "2026-11-23-06",
@@ -111,7 +123,10 @@
     "illustration": "assets/illustrations/2026-12-11-08.webp",
     "illustration_alt": "疲惫的办公室员工操作机器人控制台，机器人却翘着脚喝咖啡：本来是让 AI 帮人干活，最后变成了人每天管理 AI。",
     "illustration_kind": "satire",
-    "illustration_after": 1
+    "illustration_after": 1,
+    "bet": "我押的是 Agent 成熟后，企业人工搭建和维护复杂协同流程的负担会下降",
+    "falsification": "如果未来高效团队仍普遍依赖人工维护复杂多 Bot 架构，而且收益持续大于管理成本，我就重新判断",
+    "bet_added_on": "2026-12-17"
   },
   {
     "id": "2026-12-11-17",
@@ -127,7 +142,10 @@
     "illustration": "assets/illustrations/2026-12-11-17.webp",
     "illustration_alt": "同一群机会寻找者离开空了的代币售卖机，转向开始吐出芯片的新售卖机。",
     "illustration_kind": "satire",
-    "illustration_after": 3
+    "illustration_after": 3,
+    "bet": "我押的是套利人群迁移反映了资金和机会的迁移，而不是单独的熊市见底信号",
+    "falsification": "如果加密领域可获得的奖励和项目投入并没有收缩，AI 的迁入也不伴随新增机会，这个解释就站不住",
+    "bet_added_on": "2026-12-17"
   },
   {
     "id": "2026-12-14-10",
@@ -159,7 +177,10 @@
     "illustration": "assets/illustrations/2026-12-15-11.webp",
     "illustration_alt": "普通扫地机器人训练数据无人问津，复杂的精密工艺却吸引了更多竞价者。",
     "illustration_kind": "satire",
-    "illustration_after": 2
+    "illustration_after": 2,
+    "bet": "我押的是复杂工艺、难以仿真的真实数据相对通用数据会更稀缺、更值钱",
+    "falsification": "如果仿真和通用数据足以稳定完成复杂工艺，或者真实数据的采购与授权价格长期没有这种差异，我就重看",
+    "bet_added_on": "2026-12-17"
   },
   {
     "id": "2026-12-15-18",
@@ -175,7 +196,10 @@
     "illustration": "assets/illustrations/2026-12-15-18.webp",
     "illustration_alt": "围观者聚集在空舞台前，真正精彩的小表演却没有得到关注。",
     "illustration_kind": "satire",
-    "illustration_after": 3
+    "illustration_after": 3,
+    "bet": "我押的是隐藏阅读量会降低读者对已有热度的依赖",
+    "falsification": "如果可靠的对照实验发现隐藏阅读量后，读者仍主要跟随既有热度，低曝光的优质内容也没有得到更公平的机会，我就重看这个判断",
+    "bet_added_on": "2026-12-17"
   },
   {
     "id": "2026-12-15-12",
@@ -193,7 +217,10 @@
     "illustration_kind": "data",
     "illustration_after": 6,
     "illustration_source": "https://hai.stanford.edu/assets/files/ai_index_report_2026.pdf#page=179",
-    "illustration_note": "来源：斯坦福 HAI《2026 AI Index Report》，图 4.2.2（Quid）。金额四舍五入至亿美元，图展示 AI 私人融资增长，并不等同于套利机会或收益。"
+    "illustration_note": "来源：斯坦福 HAI《2026 AI Index Report》，图 4.2.2（Quid）。金额四舍五入至亿美元，图展示 AI 私人融资增长，并不等同于套利机会或收益。",
+    "bet": "我押的是成熟加密市场中，靠补贴和公开信息差获得的低门槛可持续套利机会会减少",
+    "falsification": "如果未来又长期出现大范围、低门槛、扣除时间和风险成本后仍然稳定的机会，我就重新判断",
+    "bet_added_on": "2026-12-17"
   },
   {
     "id": "2026-12-16-13",
@@ -209,7 +236,10 @@
     "illustration": "assets/illustrations/2026-12-16-13.webp",
     "illustration_alt": "相似的免费 AI 助手无人问津，人群争相获取独占资料库的钥匙。",
     "illustration_kind": "satire",
-    "illustration_after": 4
+    "illustration_after": 4,
+    "bet": "我押的是基础能力同质化后，独占数据、平台权限和生态比通用功能更能支撑持续付费",
+    "falsification": "如果缺少独占资源的通用 Agent 仍长期保持显著订阅溢价和用户留存，或者用户并不愿为独占资源付费，我就重看",
+    "bet_added_on": "2026-12-17"
   },
   {
     "id": "2026-12-16-14",
@@ -227,7 +257,10 @@
     "illustration_kind": "data",
     "illustration_after": 2,
     "illustration_source": "https://www-server1.wto.org/english/news_e/news25_e/stat_07oct25_e.pdf#page=34",
-    "illustration_note": "来源：WTO《Global Trade Outlook and Statistics》，2025 年 10 月更新，附表 5。数字交付服务为更广泛的在线服务类别，不是 AI Token 出口额，也不能单独证明 RWA 增长。"
+    "illustration_note": "来源：WTO《Global Trade Outlook and Statistics》，2025 年 10 月更新，附表 5。数字交付服务为更广泛的在线服务类别，不是 AI Token 出口额，也不能单独证明 RWA 增长。",
+    "bet": "我押的是 Token 和数字服务跨境交付需求扩大后，会带动相关链上结算、数字化收益权和 RWA 服务需求",
+    "falsification": "如果跨境数字服务交易持续增长，但结算及收益权长期仍主要留在链下，且没有相关 RWA 需求，我就重新判断",
+    "bet_added_on": "2026-12-17"
   },
   {
     "id": "2026-12-17-15",

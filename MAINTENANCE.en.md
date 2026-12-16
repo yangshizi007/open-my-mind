@@ -1,0 +1,11 @@
+# Editorial and maintenance rules
+
+[简体中文](MAINTENANCE.md) · [Home](README.en.md)
+
+- Record genuinely valuable ideas from actual accessible conversations, faithfully develop the core argument in the first person, and distinguish established facts from hypotheses. Do not invent source material, beliefs, episodes, predictions or verification. Keep original dates, IDs, quotes, context and previous revisions.
+- Public writing must not disclose credentials, financial balances, private relationships, health or exact location details, private links, or third-party identities without permission. A public archive is not an automatic license for reuse.
+- Where the article already contains a clear, testable judgment, optionally close with **My bet** and **What would change my mind**. Use observable counterevidence. Do not fabricate numerical thresholds, time frames, probabilities, financial positions or judgments that were never expressed. Skip purely descriptive practice notes, personal principles and questions without a defensible test. Preserve the original body and add the bet with its actual date.
+- Maintain the prediction ledger, revisit actual evidence, and append corrections instead of deleting earlier judgments.
+- Content determines visuals. Use one clear ironic point in an understated, low-saturation, hand-drawn dark-humor editorial cartoon; where relevant use real data with sources, dates, units and limitations. Use simple, high-contrast comparisons that remain legible at 320–375 px wide. No tiny legends, decorative charts, invented data, or overstated causality. If no visual helps, leave it out. Use authentic public project materials where helpful and label illustrative data properly.
+- Keep Chinese and English editions synchronized: matching record IDs, dates, topics, statuses and original meaning, monthly archives, featured articles, month overview with counts and themes, prediction ledger and web timeline. Translate text-bearing charts; share wordless cartoons; preserve authentic screenshots and explain them in English. Label translations as translations and retain Chinese original quotations in the data.
+- Check links, visuals, source notes, privacy and record consistency before committing. Update only when there is something genuinely worth preserving.
