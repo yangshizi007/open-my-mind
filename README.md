@@ -12,20 +12,36 @@
 
 ## 精选思考
 
-<table>
-<tr>
-<td width="50%" valign="top"><a href="archives/2026-12.md#2026-12-11-08"><img src="assets/illustrations/2026-12-11-08.webp" alt="疲惫的办公室员工操作机器人控制台，机器人却翘着脚喝咖啡：本来是让 AI 帮人干活，最后变成了人每天管理 AI。" width="100%"></a><br><sub>2026-12-11 · AI 与产业</sub><br><b><a href="archives/2026-12.md#2026-12-11-08">多 Bot 与多进程可能都只是过渡</a></b><p>我觉得多 Bot 和多进程可能都不是终局。</p></td>
-<td width="50%" valign="top"><a href="archives/2026-11.md#2026-11-23-04"><img src="assets/illustrations/2026-11-23-04.webp" alt="2024 年，稳定币跨境转移中涉及新兴市场及发展中经济体的比例为 86%，SWIFT 客户跨境流量对应约 15%。" width="100%"></a><br><sub>2026-11-23 · 链上金融</sub><br><b><a href="archives/2026-11.md#2026-11-23-04">稳定币可能改变跨境结算制度</a></b><p>如果全球大部分国家都习惯用稳定币支付和结算，中国的进出口产业会不会因此受阻？</p></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="archives/2026-12.md#2026-12-17-16"><img src="assets/illustrations/2026-12-17-16.webp" alt="一个人穿行于旧观点与修改过的手稿之间，保存认知变化的轨迹" width="100%"></a><br><sub>2026-12-17 · 个人认知</sub><br><b><a href="archives/2026-12.md#2026-12-17-16">长期维护个人认知档案</a></b><p>我想把平时和 AI 聊天时真正有价值的想法，慢慢沉淀到 GitHub。</p></td>
-<td width="50%" valign="top"><a href="archives/2026-12.md#2026-12-17-15"><img src="assets/illustrations/2026-12-17-15.webp" alt="小工坊里的人与机器人共同制作工具，并把设计公开给邻居" width="100%"></a><br><sub>2026-12-17 · 商业与创业</sub><br><b><a href="archives/2026-12.md#2026-12-17-15">把真实需求变成开源工具</a></b><p>我自己用 Muse 写了一个量序监控插件，解决自己监测平台缺口的问题。</p></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="archives/2026-12.md#2026-12-16-14"><img src="assets/illustrations/2026-12-16-14.webp" alt="传统集装箱转化为数字信息沿电缆跨境流动" width="100%"></a><br><sub>2026-12-16 · 链上金融</sub><br><b><a href="archives/2026-12.md#2026-12-16-14">Token 出海可能推动 RWA</a></b><p>Token 出海，很可能会快速推动 RWA 的发展，而非实体产品进出口。</p></td>
-<td width="50%" valign="top"><a href="archives/2026-12.md#2026-12-16-13"><img src="assets/illustrations/2026-12-16-13.webp" alt="一排能力近似的机器人旁，独特的资料和一把橙色钥匙引起注意" width="100%"></a><br><sub>2026-12-16 · AI 与产业</sub><br><b><a href="archives/2026-12.md#2026-12-16-13">通用 Agent 的护城河正在迁移</a></b><p>通用 Agent 的能力正在快速同质化。</p></td>
-</tr>
-</table>
+### [通用 Agent 的护城河正在迁移](archives/2026-12.md#2026-12-16-13)
+
+<sub>2026-12-16 · AI 与产业</sub>
+
+[![相似的免费 AI 助手无人问津，人群争相获取独占资料库的钥匙。](assets/illustrations/2026-12-16-13.webp)](archives/2026-12.md#2026-12-16-13)
+
+通用 Agent 的能力正在快速同质化。
+
+### [Token 出海可能推动 RWA](archives/2026-12.md#2026-12-16-14)
+
+<sub>2026-12-16 · 链上金融</sub>
+
+[![2024 年数字交付服务出口额，美国约 7410 亿美元，中国约 2210 亿美元。](assets/illustrations/2026-12-16-14.webp)](archives/2026-12.md#2026-12-16-14)
+
+Token 出海，很可能会快速推动 RWA 的发展，而非实体产品进出口。
+
+### [稳定币可能改变跨境结算制度](archives/2026-11.md#2026-11-23-04)
+
+<sub>2026-11-23 · 链上金融</sub>
+
+[![2024 年，稳定币跨境转移中涉及新兴市场及发展中经济体的比例为 86%，SWIFT 客户跨境流量对应约 15%。](assets/illustrations/2026-11-23-04.webp)](archives/2026-11.md#2026-11-23-04)
+
+如果全球大部分国家都习惯用稳定币支付和结算，中国的进出口产业会不会因此受阻？
+
+**更多精选**
+
+- [多 Bot 与多进程可能都只是过渡](archives/2026-12.md#2026-12-11-08)
+- [成熟市场的普通人套利机会减少](archives/2026-12.md#2026-12-15-12)
+- [把真实需求变成开源工具](archives/2026-12.md#2026-12-17-15)
+- [长期维护个人认知档案](archives/2026-12.md#2026-12-17-16)
 
 ---
 

@@ -11,7 +11,9 @@
     "status": "开放问题",
     "body": "如果未来 Agent 的交易频率是人的1000倍，真正受益的是谁？\n\n当交易足够快，信息差足够小，Agent 执行力足够强，过去靠这些东西产生的价值就会被稀释。\n\n对普通人来说，我觉得更值得思考的，不是怎么让自己的交易快一点，而是当执行能力越来越便宜以后，哪些东西依然稀缺？\n\n普通人怎么才能站在 Agent 的上游？",
     "illustration": "assets/illustrations/2026-10-28-01.webp",
-    "illustration_alt": "人类交易者站在高速自动化交易的巨型机器旁，思考自身的位置"
+    "illustration_alt": "狂奔的交易机器人与跑得筋疲力尽的人，收费闸口旁的人却不必参加竞速。",
+    "illustration_kind": "satire",
+    "illustration_after": 2
   },
   {
     "id": "2026-11-16-02",
@@ -25,7 +27,9 @@
     "status": "待回看",
     "body": "机构上链，本质上是在合规可控的前提下，给传统金融机构找更多分销渠道。\n\n美债很乐意上链，不只是金融创新，更可能是为了接触更多全球买家。\n\n过去我们容易站在技术的角度理解 RWA。换成资产发行方的角度，就会发现他们更关心的是资产能不能触达更多用户，结算够不够方便，以及有没有新增流动性。\n\n所以我更想关注真实的新增需求，而不是只看有多少资产被搬到了链上。",
     "illustration": "assets/illustrations/2026-11-16-02.webp",
-    "illustration_alt": "传统资产证书沿着自动化传送带进入新的分销渠道"
+    "illustration_alt": "同一批传统金融资产，一扇旧窗口和一扇面向更多买家的新窗口。",
+    "illustration_kind": "satire",
+    "illustration_after": 1
   },
   {
     "id": "2026-11-21-03",
@@ -39,7 +43,9 @@
     "status": "待回看",
     "body": "其实最容易被 AI 替代的，不是不会用 AI 的人，而是把自主权交出去的人。\n\nAI 可以帮我们放大自己的能力，也很容易让我们放弃自己的能力。\n\n很多时候自主权的放弃是无感的。它不会某一天突然取代你，而是在一次次很方便的时候，一点一点把你换掉。\n\n我觉得应该把执行交给 AI，但判断仍然是自己的。",
     "illustration": "assets/illustrations/2026-11-21-03.webp",
-    "illustration_alt": "人类将方向盘交给机器人，自己却失去了判断方向的能力"
+    "illustration_alt": "把方向盘交给机器人后，人没有自己判断前方的道路。",
+    "illustration_kind": "satire",
+    "illustration_after": 3
   },
   {
     "id": "2026-11-23-04",
@@ -71,7 +77,9 @@
     "status": "待回看",
     "body": "我觉得现在有些人对 AI 的厌恶情绪已经泛滥了，看到写得工整的文章就觉得是 AI 写的。\n\n以前人们担心的是 AI 冒充人类创作。以后真正创作的人，可能也需要证明这篇文章是自己写的。\n\n如果最后评价内容的标准变成了判断它像不像 AI，而不是它有没有价值，这件事会让很多真正创作的人寒心。",
     "illustration": "assets/illustrations/2026-11-23-05.webp",
-    "illustration_alt": "原创者排队接受真实性检查，戴着人类面具的机器人轻松通行"
+    "illustration_alt": "真正的作者被迫接受真实性检查，而戴着假胡子的机器人轻易通过。",
+    "illustration_kind": "satire",
+    "illustration_after": 2
   },
   {
     "id": "2026-11-23-06",
@@ -85,7 +93,9 @@
     "status": "长期原则",
     "body": "我想公开自己的大脑。\n\n不一定要写多大的事情，也不一定要证明某个判断正确。\n\n我更想把每个阶段自己真正相信的东西记录下来，包括后来发现自己错了的地方。\n\n不为了流量去蹭热点，也不为了让自己看起来正确而删掉过去的想法。\n\n多年后再回头看，或许才知道自己的认知是怎么一步一步变成现在这样的。",
     "illustration": "assets/illustrations/2026-11-23-06.webp",
-    "illustration_alt": "一个人打开大脑，供读者翻阅里面保存的思考和手稿"
+    "illustration_alt": "公开阅读空间把被划掉的旧观点当成值得保留的档案，废纸机却没有用场。",
+    "illustration_kind": "satire",
+    "illustration_after": 3
   },
   {
     "id": "2026-12-11-08",
@@ -115,7 +125,9 @@
     "status": "待回看",
     "body": "撸毛的人从币圈转向 AI，其实是一个很有意思的周期信号。\n\n因为项目方不赚钱，Web3 没多少钱可撸了。而 AI 还处在资金不断涌入、市场不成熟的阶段。\n\n让我想到了动物大迁徙。\n\n人并没有消失，只是从一个机会越来越少的地方，转向一个机会更多的地方。\n\n这不能单独说明加密市场已经见底，但它确实能帮助我观察资金和机会正在往哪里迁移。",
     "illustration": "assets/illustrations/2026-12-11-17.webp",
-    "illustration_alt": "拿着铲子的人群从废弃矿场迁移到新的算力工场"
+    "illustration_alt": "同一群机会寻找者离开空了的代币售卖机，转向开始吐出芯片的新售卖机。",
+    "illustration_kind": "satire",
+    "illustration_after": 3
   },
   {
     "id": "2026-12-14-10",
@@ -129,7 +141,9 @@
     "status": "长期原则",
     "body": "以后研究一个新行业，我想用六个问题来理解。\n\n1. 新异性：出现了什么过去不存在的事物？\n2. 行为变化：人、企业或 AI 的行为发生了什么改变？\n3. 正反馈：哪些变化正在相互强化？\n4. 结构涌现：正在形成什么新的经济结构？\n5. 价值沉淀：最终谁能够捕获这个结构产生的价值？\n6. 结构消融：什么变化可能摧毁这套结构？\n\n我最关心的不是一个行业短期有多热，而是新结构如何形成，价值最终流向哪里，以及什么可能让这套结构消失。",
     "illustration": "assets/illustrations/2026-12-14-10.webp",
-    "illustration_alt": "研究者观察一颗种子中生长、演化并消融的复杂经济结构"
+    "illustration_alt": "用新异性、行为变化、正反馈、结构涌现、价值沉淀和结构消融六个问题研究产业。",
+    "illustration_kind": "framework",
+    "illustration_after": 2
   },
   {
     "id": "2026-12-15-11",
@@ -143,7 +157,9 @@
     "status": "待回看",
     "body": "现在算力有多被追捧，以后物理世界的数据可能就会有多被追捧。\n\n普通的扫地、叠衣服这种通用数据会持续贬值，涉及复杂工艺或者高级技工的数据，应该会越来越值钱。\n\n因为这些数据不是拿着摄像头随便拍就能获得的。\n\n如果仿真能解决大部分通用场景，真实数据的价值反而可能更多集中在复杂、难以模拟的场景。\n\n中国过去几十年积累的制造业优势，可能会在机器人时代被重新定价。",
     "illustration": "assets/illustrations/2026-12-15-11.webp",
-    "illustration_alt": "量产机器人练习扫地，稀有工艺工具却被陈列在博物馆式展柜内"
+    "illustration_alt": "普通扫地机器人训练数据无人问津，复杂的精密工艺却吸引了更多竞价者。",
+    "illustration_kind": "satire",
+    "illustration_after": 2
   },
   {
     "id": "2026-12-15-18",
@@ -157,7 +173,9 @@
     "status": "待回看",
     "body": "如果平台不显示阅读量，本质上可能是想让内容价值产生流量，而不是让流量本身产生流量。\n\n比如你看到一条推文，有100万浏览，即使内容一般，你也愿意停下来看看。\n\n但如果一篇很有价值的文章只有100个浏览，很多人可能直接划过去了。\n\n我更希望自己愿不愿意读一篇文章，是由内容决定的，而不是由前面有多少人看过它决定的。",
     "illustration": "assets/illustrations/2026-12-15-18.webp",
-    "illustration_alt": "拥挤人群追逐空洞的报纸，安静的读者发现真正有价值的一页"
+    "illustration_alt": "围观者聚集在空舞台前，真正精彩的小表演却没有得到关注。",
+    "illustration_kind": "satire",
+    "illustration_after": 3
   },
   {
     "id": "2026-12-15-12",
@@ -171,7 +189,11 @@
     "status": "待回看",
     "body": "加密未来会很好，但加密给普通人的机会会越来越少。\n\n真正长期留在这个行业的，我觉得会是三类人：\n\n1. 愿意长期定投的。\n2. 愿意长期交易的。\n3. 高风险投机的人。\n\n对普通人来说，代币化产品会越来越方便，支付、交易、利率都有可能享受到更好的体验。\n\n但想薅羊毛，机会可能越来越少。越成熟的市场，单纯靠信息差套利的空间通常越小。\n\n想寻找新的信息差，我觉得应该去看市场还不成熟、钱仍然不断进去的地方，比如现在的 AI。",
     "illustration": "assets/illustrations/2026-12-15-12.webp",
-    "illustration_alt": "一位淘金者在成熟市场的硬地上挖掘，远方新工场正在建设"
+    "illustration_alt": "全球 AI 私人投资从 2024 年约 1515 亿美元增长到 2025 年约 3447 亿美元。",
+    "illustration_kind": "data",
+    "illustration_after": 6,
+    "illustration_source": "https://hai.stanford.edu/assets/files/ai_index_report_2026.pdf#page=179",
+    "illustration_note": "来源：斯坦福 HAI《2026 AI Index Report》，图 4.2.2（Quid）。金额四舍五入至亿美元，图展示 AI 私人融资增长，并不等同于套利机会或收益。"
   },
   {
     "id": "2026-12-16-13",
@@ -185,7 +207,9 @@
     "status": "待回看",
     "body": "通用 Agent 的能力正在快速同质化。\n\n最近用了 Muse，感觉普通人如果对 X 的数据和账号管理依赖不强，完全可以把它作为 GrokBot 的一种替代选择。\n\n以后 Agent 基础功能可能都会免费。\n\n真正吸引用户持续付费的，可能不是某个通用功能本身，而是别人拿不到的数据、平台权限和生态。\n\n所以我更想关注的是这些 Agent 背后的独占资源，而不是今天谁多了一个按钮、明天谁又少了一个功能。",
     "illustration": "assets/illustrations/2026-12-16-13.webp",
-    "illustration_alt": "一排能力近似的机器人旁，独特的资料和一把橙色钥匙引起注意"
+    "illustration_alt": "相似的免费 AI 助手无人问津，人群争相获取独占资料库的钥匙。",
+    "illustration_kind": "satire",
+    "illustration_after": 4
   },
   {
     "id": "2026-12-16-14",
@@ -199,7 +223,11 @@
     "status": "待回看",
     "body": "Token 出海，很可能会快速推动 RWA 的发展，而非实体产品进出口。\n\n过去我们理解的出海，大多涉及产品、物流、仓储、回款。\n\n但如果未来大量跨国交易来自数字服务和 Token，价值的交付方式就发生了变化。\n\n我想知道的是，当这些数字服务的跨境结算需求不断增加，会不会有更多资金、收益权和金融服务通过链上体系组织起来？\n\n这可能是 AI 和 RWA 之间一条值得持续研究的联系。",
     "illustration": "assets/illustrations/2026-12-16-14.webp",
-    "illustration_alt": "传统集装箱转化为数字信息沿电缆跨境流动"
+    "illustration_alt": "2024 年数字交付服务出口额，美国约 7410 亿美元，中国约 2210 亿美元。",
+    "illustration_kind": "data",
+    "illustration_after": 2,
+    "illustration_source": "https://www-server1.wto.org/english/news_e/news25_e/stat_07oct25_e.pdf#page=34",
+    "illustration_note": "来源：WTO《Global Trade Outlook and Statistics》，2025 年 10 月更新，附表 5。数字交付服务为更广泛的在线服务类别，不是 AI Token 出口额，也不能单独证明 RWA 增长。"
   },
   {
     "id": "2026-12-17-15",
@@ -213,7 +241,11 @@
     "status": "实践记录",
     "body": "我自己用 Muse 写了一个量序监控插件，解决自己监测平台缺口的问题。\n\n最早只是想不用每天盯着网页，后来一点点加上了需要的功能，再通过 GPT 看代码，发现问题就改。\n\n我觉得这才是 AI 对普通人真正有意思的地方。\n\n过去发现问题以后，可能还得找懂技术的人。现在可以先自己做出来、自己用，看看它是不是真的解决了问题。\n\n如果对我有价值，再考虑开源给其他有同样需求的人。",
     "illustration": "assets/illustrations/2026-12-17-15.webp",
-    "illustration_alt": "小工坊里的人与机器人共同制作工具，并把设计公开给邻居"
+    "illustration_alt": "本人量序自动监控插件的公开项目界面示意局部，显示示例缺口提示。",
+    "illustration_kind": "source",
+    "illustration_after": 1,
+    "illustration_source": "https://github.com/yangshizi007/liangxu-auto-monitor/blob/main/assets/preview.svg",
+    "illustration_note": "来源：本人开源项目量序自动监控的公开 README 界面示意图局部。图中状态为演示数据，不是实时平台信息。"
   },
   {
     "id": "2026-12-17-16",
@@ -227,6 +259,8 @@
     "status": "长期原则",
     "body": "我想把平时和 AI 聊天时真正有价值的想法，慢慢沉淀到 GitHub。\n\n不需要为了更新而更新，也不需要每一次对话都记录。\n\n当我有新的判断，或者旧的判断发生变化时，就把它留下来。\n\n如果以后发现自己错了，也不用把以前的东西删掉，直接在后面补上新的想法。\n\n这个项目可以一直做下去。",
     "illustration": "assets/illustrations/2026-12-17-16.webp",
-    "illustration_alt": "一个人穿行于旧观点与修改过的手稿之间，保存认知变化的轨迹"
+    "illustration_alt": "档案管理员把作者划掉的旧判断与后来补上的新判断一并保存，而不是让旧观点被擦掉。",
+    "illustration_kind": "satire",
+    "illustration_after": 4
   }
 ]
