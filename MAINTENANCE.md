@@ -30,3 +30,9 @@
 - 将有证伪条件的判断同步至 PREDICTIONS.md（及对应英文台账），按时间追加证据、错误与新判断，保留原判断和正文。不要追求每条都猜对。
 - 新增或修正文章需同时维护中文和英文：首页 README.md / README.en.md、中文月份档案 / archives/en/、records.json / records.en.json、PREDICTIONS.md / PREDICTIONS.en.md、index.html / index.en.html。英文自然、忠实，避免扩大原意；同 ID、日期、主题和状态对应。原创中文引文保留，英文明确作为译文。
 - 两种语言首页顶部都置顶月份档案汇总（月份倒序、篇数、核心主题、完整月档案入口），更新每月概要与篇数。图表若含中文文字，应提供英文版本（assets/illustrations/en/），无字漫画可共用，真实原始界面保留原貌并加英文说明。检查切换语言链接和完整档案同步。
+
+## 搜索与传播
+
+- 保留两种 README 的清晰页面标题、简短自然的项目介绍、月份与主题索引；网页的 title、description、Open Graph、X 分享卡片及语言切换 metadata 同步维护。不堆砌关键词、不伪造流量或 Star。
+- 仓库 About 的推荐 Topics（在 GitHub 仓库管理中设置，不等于正文关键词）：`digital-garden`、`open-notebook`、`learning-in-public`、`personal-knowledge-management`、`knowledge-base`、`critical-thinking`、`mental-models`、`decision-making`、`forecasting`、`ai-agents`、`robotics`、`stablecoins`、`rwa`、`investing`、`entrepreneurship`、`bilingual`。选择与实际内容相关的标签，不为热度添加无关主题。
+- 尚未配置公开网页地址时，不预设不存在的 canonical URL 或 sitemap。若以后启用独立网站，使用实际公开地址维护 canonical、语言版本链接及 sitemap。

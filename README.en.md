@@ -10,6 +10,8 @@
 
 > I want to leave a complete record of how I understand a changing world. Not to prove that I am right, but to see how my thinking evolves, step by step.
 
+Jimmy’s public thinking journal on AI, robotics, on-chain finance, investing and entrepreneurship. Original judgments, new evidence and revisions, preserved over time.
+
 ## Monthly archive overview
 
 - **[December 2026](archives/en/2026-12.md)** · 10 articles — AI tools and emerging business opportunities, on-chain finance, robotics data, a framework for complex industries, and the practice of maintaining this archive.
