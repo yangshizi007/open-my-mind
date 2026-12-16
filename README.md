@@ -10,9 +10,13 @@
 
 > 我想把自己如何理解这个不断变化的世界，完整地留下来。不是证明自己正确，而是看看自己的认知怎么一步一步发生变化。
 
-## 最近的思考
+## 精选思考
 
 <table>
+<tr>
+<td width="50%" valign="top"><a href="archives/2026-12.md#2026-12-11-08"><img src="assets/illustrations/2026-12-11-08.webp" alt="疲惫的办公室员工操作机器人控制台，机器人却翘着脚喝咖啡：本来是让 AI 帮人干活，最后变成了人每天管理 AI。" width="100%"></a><br><sub>2026-12-11 · AI 与产业</sub><br><b><a href="archives/2026-12.md#2026-12-11-08">多 Bot 与多进程可能都只是过渡</a></b><p>我觉得多 Bot 和多进程可能都不是终局。</p></td>
+<td width="50%" valign="top"><a href="archives/2026-11.md#2026-11-23-04"><img src="assets/illustrations/2026-11-23-04.webp" alt="2024 年跨境流量构成：SWIFT 客户跨境流量约 85% 为发达经济体之间、13% 为发达与新兴及发展中经济体之间、2% 为新兴及发展中经济体之间；USDT 与 USDC 对应 14%、52%、34%。" width="100%"></a><br><sub>2026-11-23 · 链上金融</sub><br><b><a href="archives/2026-11.md#2026-11-23-04">稳定币可能改变跨境结算制度</a></b><p>如果全球大部分国家都习惯用稳定币支付和结算，中国的进出口产业会不会因此受阻？</p></td>
+</tr>
 <tr>
 <td width="50%" valign="top"><a href="archives/2026-12.md#2026-12-17-16"><img src="assets/illustrations/2026-12-17-16.webp" alt="一个人穿行于旧观点与修改过的手稿之间，保存认知变化的轨迹" width="100%"></a><br><sub>2026-12-17 · 个人认知</sub><br><b><a href="archives/2026-12.md#2026-12-17-16">长期维护个人认知档案</a></b><p>我想把平时和 AI 聊天时真正有价值的想法，慢慢沉淀到 GitHub。</p></td>
 <td width="50%" valign="top"><a href="archives/2026-12.md#2026-12-17-15"><img src="assets/illustrations/2026-12-17-15.webp" alt="小工坊里的人与机器人共同制作工具，并把设计公开给邻居" width="100%"></a><br><sub>2026-12-17 · 商业与创业</sub><br><b><a href="archives/2026-12.md#2026-12-17-15">把真实需求变成开源工具</a></b><p>我自己用 Muse 写了一个量序监控插件，解决自己监测平台缺口的问题。</p></td>
@@ -20,10 +24,6 @@
 <tr>
 <td width="50%" valign="top"><a href="archives/2026-12.md#2026-12-16-14"><img src="assets/illustrations/2026-12-16-14.webp" alt="传统集装箱转化为数字信息沿电缆跨境流动" width="100%"></a><br><sub>2026-12-16 · 链上金融</sub><br><b><a href="archives/2026-12.md#2026-12-16-14">Token 出海可能推动 RWA</a></b><p>Token 出海，很可能会快速推动 RWA 的发展，而非实体产品进出口。</p></td>
 <td width="50%" valign="top"><a href="archives/2026-12.md#2026-12-16-13"><img src="assets/illustrations/2026-12-16-13.webp" alt="一排能力近似的机器人旁，独特的资料和一把橙色钥匙引起注意" width="100%"></a><br><sub>2026-12-16 · AI 与产业</sub><br><b><a href="archives/2026-12.md#2026-12-16-13">通用 Agent 的护城河正在迁移</a></b><p>通用 Agent 的能力正在快速同质化。</p></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="archives/2026-12.md#2026-12-15-18"><img src="assets/illustrations/2026-12-15-18.webp" alt="拥挤人群追逐空洞的报纸，安静的读者发现真正有价值的一页" width="100%"></a><br><sub>2026-12-15 · AI 与产业</sub><br><b><a href="archives/2026-12.md#2026-12-15-18">让内容价值产生流量，而不是流量产生流量</a></b><p>如果平台不显示阅读量，本质上可能是想让内容价值产生流量，而不是让流量本身产生流量。</p></td>
-<td width="50%" valign="top"><a href="archives/2026-12.md#2026-12-15-11"><img src="assets/illustrations/2026-12-15-11.webp" alt="量产机器人练习扫地，稀有工艺工具却被陈列在博物馆式展柜内" width="100%"></a><br><sub>2026-12-15 · 机器人</sub><br><b><a href="archives/2026-12.md#2026-12-15-11">物理世界的数据可能成为战略资源</a></b><p>现在算力有多被追捧，以后物理世界的数据可能就会有多被追捧。</p></td>
 </tr>
 </table>
 

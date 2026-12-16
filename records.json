@@ -53,7 +53,11 @@
     "status": "待回看",
     "body": "如果全球大部分国家都习惯用稳定币支付和结算，中国的进出口产业会不会因此受阻？\n\n我猜可能会和当年保税区走过的路线有点类似。\n\n先通过香港等渠道进行跨境结算，再探索国内可监管的试点，让境内企业有机会接入新的结算方式。\n\n这不是说国内一定会开放，而是如果全球贸易的结算习惯真的发生变化，国内企业怎么跟上？\n\n这个问题值得长期观察。",
     "illustration": "assets/illustrations/2026-11-23-04.webp",
-    "illustration_alt": "一枚橙色硬币穿过便捷的新通道，传统跨境手续仍在排队"
+    "illustration_alt": "2024 年跨境流量构成：SWIFT 客户跨境流量约 85% 为发达经济体之间、13% 为发达与新兴及发展中经济体之间、2% 为新兴及发展中经济体之间；USDT 与 USDC 对应 14%、52%、34%。",
+    "illustration_kind": "data",
+    "illustration_after": 1,
+    "illustration_source": "https://www.elibrary.imf.org/view/journals/087/2026/021/article-A001-en.xml",
+    "illustration_note": "数据来源：IMF《Foreign Currency Stablecoins》（2026-10-09），图 1 第 3 栏。SWIFT 百分比按原图约读；USDT/USDC 为估算跨境链上转移（不含 DeFi），不能等同于贸易结算额。"
   },
   {
     "id": "2026-11-23-05",
@@ -95,7 +99,9 @@
     "status": "待回看",
     "body": "我觉得多 Bot 和多进程可能都不是终局。\n\n目前阶段，如果只用一个最强模型，多线程的优势更大。但假如同时订阅 GPT、Claude、Gemini，多 Bot 可能更适合。\n\n每次新技术出现，我们都会用过去的思维去设计新产品。\n\n过于复杂的 Agent 组织架构，反而会增加人的工作量。出了问题，光是回溯、调整 Skills、重新设计协作流程就够累的。\n\n本来是让 AI 帮人干活，最后变成了人每天管理 AI。\n\n未来企业做 AI 转型，很可能只需要把资料、目标和权限交给 AI。",
     "illustration": "assets/illustrations/2026-12-11-08.webp",
-    "illustration_alt": "被众多机器人助手和纠缠线路包围的人类办公室经理"
+    "illustration_alt": "疲惫的办公室员工操作机器人控制台，机器人却翘着脚喝咖啡：本来是让 AI 帮人干活，最后变成了人每天管理 AI。",
+    "illustration_kind": "satire",
+    "illustration_after": 1
   },
   {
     "id": "2026-12-11-17",
