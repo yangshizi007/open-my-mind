@@ -53,11 +53,11 @@
     "status": "待回看",
     "body": "如果全球大部分国家都习惯用稳定币支付和结算，中国的进出口产业会不会因此受阻？\n\n我猜可能会和当年保税区走过的路线有点类似。\n\n先通过香港等渠道进行跨境结算，再探索国内可监管的试点，让境内企业有机会接入新的结算方式。\n\n这不是说国内一定会开放，而是如果全球贸易的结算习惯真的发生变化，国内企业怎么跟上？\n\n这个问题值得长期观察。",
     "illustration": "assets/illustrations/2026-11-23-04.webp",
-    "illustration_alt": "2024 年跨境流量构成：SWIFT 客户跨境流量约 85% 为发达经济体之间、13% 为发达与新兴及发展中经济体之间、2% 为新兴及发展中经济体之间；USDT 与 USDC 对应 14%、52%、34%。",
+    "illustration_alt": "2024 年，稳定币跨境转移中涉及新兴市场及发展中经济体的比例为 86%，SWIFT 客户跨境流量对应约 15%。",
     "illustration_kind": "data",
     "illustration_after": 1,
     "illustration_source": "https://www.elibrary.imf.org/view/journals/087/2026/021/article-A001-en.xml",
-    "illustration_note": "数据来源：IMF《Foreign Currency Stablecoins》（2026-10-09），图 1 第 3 栏。SWIFT 百分比按原图约读；USDT/USDC 为估算跨境链上转移（不含 DeFi），不能等同于贸易结算额。"
+    "illustration_note": "来源：IMF（2026），图 1 第 3 栏。各渠道自身流量占比；稳定币为估算跨境链上转移（不含 DeFi），并非贸易结算额。SWIFT 为约数。"
   },
   {
     "id": "2026-11-23-05",

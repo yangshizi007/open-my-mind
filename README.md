@@ -15,7 +15,7 @@
 <table>
 <tr>
 <td width="50%" valign="top"><a href="archives/2026-12.md#2026-12-11-08"><img src="assets/illustrations/2026-12-11-08.webp" alt="疲惫的办公室员工操作机器人控制台，机器人却翘着脚喝咖啡：本来是让 AI 帮人干活，最后变成了人每天管理 AI。" width="100%"></a><br><sub>2026-12-11 · AI 与产业</sub><br><b><a href="archives/2026-12.md#2026-12-11-08">多 Bot 与多进程可能都只是过渡</a></b><p>我觉得多 Bot 和多进程可能都不是终局。</p></td>
-<td width="50%" valign="top"><a href="archives/2026-11.md#2026-11-23-04"><img src="assets/illustrations/2026-11-23-04.webp" alt="2024 年跨境流量构成：SWIFT 客户跨境流量约 85% 为发达经济体之间、13% 为发达与新兴及发展中经济体之间、2% 为新兴及发展中经济体之间；USDT 与 USDC 对应 14%、52%、34%。" width="100%"></a><br><sub>2026-11-23 · 链上金融</sub><br><b><a href="archives/2026-11.md#2026-11-23-04">稳定币可能改变跨境结算制度</a></b><p>如果全球大部分国家都习惯用稳定币支付和结算，中国的进出口产业会不会因此受阻？</p></td>
+<td width="50%" valign="top"><a href="archives/2026-11.md#2026-11-23-04"><img src="assets/illustrations/2026-11-23-04.webp" alt="2024 年，稳定币跨境转移中涉及新兴市场及发展中经济体的比例为 86%，SWIFT 客户跨境流量对应约 15%。" width="100%"></a><br><sub>2026-11-23 · 链上金融</sub><br><b><a href="archives/2026-11.md#2026-11-23-04">稳定币可能改变跨境结算制度</a></b><p>如果全球大部分国家都习惯用稳定币支付和结算，中国的进出口产业会不会因此受阻？</p></td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="archives/2026-12.md#2026-12-17-16"><img src="assets/illustrations/2026-12-17-16.webp" alt="一个人穿行于旧观点与修改过的手稿之间，保存认知变化的轨迹" width="100%"></a><br><sub>2026-12-17 · 个人认知</sub><br><b><a href="archives/2026-12.md#2026-12-17-16">长期维护个人认知档案</a></b><p>我想把平时和 AI 聊天时真正有价值的想法，慢慢沉淀到 GitHub。</p></td>
