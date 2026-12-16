@@ -26,6 +26,14 @@
 
 The capabilities of general-purpose agents are rapidly converging.
 
+### [Physical-world data may become a strategic resource](archives/en/2026-12.md#2026-12-15-11)
+
+<sub>2026-12-15 · Robotics</sub>
+
+[![Generic floor-sweeping training material attracts no bidders, while precision craftsmanship draws intense interest.](assets/illustrations/2026-12-15-11.webp)](archives/en/2026-12.md#2026-12-15-11)
+
+The way computing power is sought after today may be how physical-world data is sought after tomorrow.
+
 ### [Exporting tokens could accelerate real-world asset adoption](archives/en/2026-12.md#2026-12-16-14)
 
 <sub>2026-12-16 · On-chain Finance</sub>
@@ -34,16 +42,9 @@ The capabilities of general-purpose agents are rapidly converging.
 
 Exporting tokens may accelerate the development of real-world assets (RWA), rather than growth coming from imports and exports of physical products.
 
-### [Stablecoins could change cross-border settlement](archives/en/2026-11.md#2026-11-23-04)
-
-<sub>2026-11-23 · On-chain Finance</sub>
-
-[![In 2024, 86% of estimated cross-border stablecoin flows involved emerging market and developing economies, versus approximately 15% of SWIFT customer flows.](assets/illustrations/en/2026-11-23-04.webp)](archives/en/2026-11.md#2026-11-23-04)
-
-If most countries become accustomed to paying and settling with stablecoins, could this create obstacles for China’s import and export industries?
-
 **More selected articles**
 
+- [Stablecoins could change cross-border settlement](archives/en/2026-11.md#2026-11-23-04)
 - [Multi-bot and multi-process architectures may both be transitional](archives/en/2026-12.md#2026-12-11-08)
 - [Arbitrage opportunities for ordinary people shrink as markets mature](archives/en/2026-12.md#2026-12-15-12)
 - [Turning a real need into an open-source tool](archives/en/2026-12.md#2026-12-17-15)
