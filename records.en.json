@@ -80,7 +80,9 @@
     "falsification": "I would reconsider if stablecoin growth remains confined to crypto trading rather than trade payments, or traditional payment systems fully meet the new demand.",
     "bet_added_on": "2026-12-17",
     "quote_original": "如果全球大部分国家，都习惯有稳定币支付和结算的方式，那中国的进出口产业，会不会因此受阻？",
-    "language": "en"
+    "language": "en",
+    "review_note": "What interests me is whether exporters are actually hearing from customers who want to pay in stablecoins, not how much on-chain transfer volume has grown.",
+    "review_note_after": 4
   },
   {
     "id": "2026-11-23-05",
@@ -101,7 +103,9 @@
     "falsification": "I would reconsider if platforms and readers can reliably judge work by its value without requiring creators to provide additional proof.",
     "bet_added_on": "2026-12-17",
     "quote_original": "我觉得有的人厌恶ai的情绪泛滥了，看到工整的都感觉是ai写的。",
-    "language": "en"
+    "language": "en",
+    "review_note": "Will posting an article eventually mean posting a draft alongside it?",
+    "review_note_after": 2
   },
   {
     "id": "2026-11-23-06",
@@ -140,7 +144,9 @@
     "falsification": "I would reconsider if effective teams still routinely need manually maintained multi-bot architectures and their benefits consistently exceed the management costs.",
     "bet_added_on": "2026-12-17",
     "quote_original": "本来是让AI帮人干活，最后变成了人每天管理AI",
-    "language": "en"
+    "language": "en",
+    "review_note": "Let’s see how much work this really saves businesses, or whether they just end up hiring more people to manage agents.",
+    "review_note_after": 4
   },
   {
     "id": "2026-12-11-17",
@@ -200,7 +206,9 @@
     "falsification": "I would reconsider if simulation and generic data consistently solve complex processes, or if real-world data acquisition and licensing prices do not reflect this difference over time.",
     "bet_added_on": "2026-12-17",
     "quote_original": "普通的扫地、叠衣服这种通用数据会持续贬值，涉及复杂工艺或者高级技工数据，应该会越来越值钱\n\n中国过去几十年积累的制造业优势，可能会在机器人时代被重新定价",
-    "language": "en"
+    "language": "en",
+    "review_note": "What robotics companies actually buy and how much they pay may be more revealing than their demo videos.",
+    "review_note_after": 4
   },
   {
     "id": "2026-12-15-18",
@@ -221,7 +229,9 @@
     "falsification": "I would reconsider if credible controlled tests showed that readers still mainly follow existing popularity and valuable low-exposure content gains no fairer opportunity.",
     "bet_added_on": "2026-12-17",
     "quote_original": "X这次不显示阅读量，本质上是要鼓励通过内容价值来产生流量，而不是流量本身产生流量",
-    "language": "en"
+    "language": "en",
+    "review_note": "I’d love to see whether hiding view counts gets more people to read good articles they would otherwise have skipped.",
+    "review_note_after": 3
   },
   {
     "id": "2026-12-15-12",
@@ -265,7 +275,9 @@
     "falsification": "I would reconsider if general-purpose agents without exclusive resources sustain substantial subscription premiums and retention, or users are unwilling to pay for exclusive access.",
     "bet_added_on": "2026-12-17",
     "quote_original": "以后Agent基础功能应该都会免费，独占数据和生态应该才会吸引付费订阅",
-    "language": "en"
+    "language": "en",
+    "review_note": "Of course, if agents without exclusive resources keep people renewing every year, generic capabilities may be worth more than I think.",
+    "review_note_after": 4
   },
   {
     "id": "2026-12-16-14",

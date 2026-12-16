@@ -6,7 +6,7 @@
 
 # Open My Mind
 
-[Monthly archives](#monthly-archive-overview) · [Timeline](#cognition-timeline) · [Topics](#topic-index) · [Bets & revisions](PREDICTIONS.en.md) · [X · 加密刘](https://x.com/jiamiliu007)
+[Monthly archives](#monthly-archive-overview) · [Timeline](#cognition-timeline) · [Topics](#topic-index) · [Judgments & revisions](PREDICTIONS.en.md) · [X · 加密刘](https://x.com/jiamiliu007)
 
 > I want to leave a complete record of how I understand a changing world. Not to prove that I am right, but to see how my thinking evolves, step by step.
 
@@ -132,9 +132,9 @@ If most countries become accustomed to paying and settling with stablecoins, cou
 
 ## About this project
 
-This is not a news digest or investment advice. These articles come from my everyday conversations and reflections, preserving the core ideas while developing them into independent entries. As my thinking changes, older views remain and new ones are appended in chronological order. When a view is testable, I record my bet and what would change my mind. No artificial predictions for every entry. The English edition is a translation of the Chinese archive, with the same dates and record IDs.
+This is not a news digest or investment advice. These articles come from my everyday conversations and reflections, preserving the core ideas while developing them into independent entries. As my thinking changes, older views remain and new ones are appended in chronological order. Some judgments are worth revisiting; I mention what to watch where it adds to the article. There is no need to force one into every entry. The English edition is a translation of the Chinese archive, with the same dates and record IDs.
 
-- [Bets, falsification & revisions](PREDICTIONS.en.md)
+- [Judgments & revisions](PREDICTIONS.en.md)
 - [Interactive timeline](index.en.html) (download the repository and open locally)
 - [Archive data](records.en.json)
 - [Editorial and maintenance rules](MAINTENANCE.en.md)
