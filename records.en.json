@@ -1,5 +1,33 @@
 [
   {
+    "id": "2026-10-23-19",
+    "date": "2026-10-23",
+    "topic": "On-chain Finance",
+    "title": "Making the chain less visible may matter more than making it faster",
+    "kind": "Industry judgment",
+    "quote": "Earn a higher return on idle money",
+    "source": "Original Chinese discussion, 2026-10-23 (topic: Making the chain less visible may matter more than making it faster)",
+    "source_type": "Translated excerpt from original Chinese discussion",
+    "status": "To revisit",
+    "body": "I think the main reason for Robinhood to build a chain is not to get existing crypto users onto another network. It is to let its existing customers use on-chain financial services seamlessly.\n\nI see three possible stages: applications such as memes and launchpads help bootstrap the network; DeFi gives capital a reason to stay; AI agents then make complex DeFi services accessible to ordinary people.\n\nOrdinary people do not necessarily want to learn how to use wallets, bridge assets or find yields. They might just ask whether their idle money could earn a higher return.\n\nSo I would rather watch whether existing brokerage customers can use these services naturally than simply count more on-chain transactions.",
+    "quote_original": "闲置的钱做到更高收益",
+    "language": "en"
+  },
+  {
+    "id": "2026-10-23-20",
+    "date": "2026-10-23",
+    "topic": "On-chain Finance",
+    "title": "Uniswap's risk may be losing control of the order-flow gateway",
+    "kind": "Industry judgment",
+    "quote": "",
+    "source": "Original Chinese discussion, 2026-10-23 (topic: Uniswap's risk may be losing control of the order-flow gateway)",
+    "source_type": "Paraphrase of original Chinese discussion; no verbatim quotation recovered",
+    "status": "To revisit",
+    "body": "Ordinary people coming on-chain may never use Uniswap directly.\n\nIf brokerages, exchanges or AI agents aggregate the trading interface, users may place orders in their existing apps without knowing which protocol executes them.\n\nHooks can help Uniswap access more liquidity, but accessing liquidity and controlling the order-flow gateway are different things.\n\nWhen studying a trading protocol's moat, I would look beyond its current volume and ask who brings in the orders.",
+    "quote_original": "",
+    "language": "en"
+  },
+  {
     "id": "2026-10-28-01",
     "date": "2026-10-28",
     "topic": "AI & Industry",
@@ -21,6 +49,44 @@
     "language": "en"
   },
   {
+    "id": "2026-10-30-21",
+    "date": "2026-10-30",
+    "topic": "On-chain Finance",
+    "title": "On-chain finance needs assets with different functions",
+    "kind": "Industry judgment",
+    "quote": "Stablecoins for payments, Treasury tokens for collateral, BTC and ETH for reserves, public chains for settlement",
+    "source": "Original Chinese discussion, 2026-10-30 (topic: On-chain finance needs assets with different functions)",
+    "source_type": "Translated excerpt from original Chinese discussion",
+    "status": "To revisit",
+    "body": "I do not think one asset necessarily has to perform every function in future on-chain finance.\n\nStablecoins for payments, Treasury tokens for collateral, BTC and ETH for reserves, public chains for settlement.\n\nThese are different needs. Payments require relative stability, collateral needs market acceptance and sufficient liquidity, and reserves and settlement follow their own logic.\n\nI am especially interested in whether tokenized Treasuries can become mainstream on-chain collateral. For an issuer, this is not just moving an asset into another database; it is giving the asset new financial uses.\n\nThis is simply how I currently organize on-chain finance. It does not mean each asset can perform only one function.",
+    "quote_original": "稳定币支付、美债token抵押、BTC+ETH储备、公链结算",
+    "language": "en",
+    "bet": "Tokenized Treasuries could become an important form of on-chain collateral.",
+    "falsification": "Watch actual collateral composition in lending and collateral markets. Growth in outstanding Treasury tokens without sustained collateral use, or use largely limited to holding and redemption, would weaken this judgment.",
+    "bet_added_on": "2026-12-17",
+    "illustration": "assets/illustrations/en/2026-10-30-21.svg",
+    "illustration_alt": "Four conceptual functions: payments, collateral, reserves, settlement.",
+    "illustration_kind": "framework",
+    "illustration_after": 2
+  },
+  {
+    "id": "2026-11-11-22",
+    "date": "2026-11-11",
+    "topic": "On-chain Finance",
+    "title": "ETH's value may shift from gas to reserves and collateral",
+    "kind": "Industry judgment",
+    "quote": "",
+    "source": "Original Chinese discussion, 2026-11-11 (topic: ETH's value may shift from gas to reserves and collateral)",
+    "source_type": "Paraphrase of original Chinese discussion; no verbatim quotation recovered",
+    "status": "To revisit",
+    "body": "What interests me about ETH this cycle may not be gas revenue, but whether more capital wants to hold ETH as a reserve and collateral asset.\n\nIn the previous cycle, the Ethereum ecosystem and L2s developed, but my impression was that ecosystem growth did not fully translate into value for the mainnet or ETH itself.\n\nIf more assets come on-chain, can ETH become a reserve or collateral asset within the financial system behind them, rather than merely being used to pay fees?\n\nThis path could have a high ceiling, but it is not easy. What ultimately matters is whether there is genuinely new demand to hold ETH and use it as collateral.",
+    "quote_original": "",
+    "language": "en",
+    "bet": "ETH's long-term value may come increasingly from demand for reserves and collateral rather than gas alone.",
+    "falsification": "If on-chain assets and financial activity grow without corresponding demand to hold ETH or use it as collateral, or new collateral demand largely goes to other assets, the thesis is challenged.",
+    "bet_added_on": "2026-12-17"
+  },
+  {
     "id": "2026-11-16-02",
     "date": "2026-11-16",
     "topic": "On-chain Finance",
@@ -40,6 +106,24 @@
     "bet_added_on": "2026-12-17",
     "quote_original": "机构上链，本质上是在合规可控的前提下，给传统金融机构找更多分销渠道。",
     "language": "en"
+  },
+  {
+    "id": "2026-11-17-23",
+    "date": "2026-11-17",
+    "topic": "On-chain Finance",
+    "title": "Public-chain moats: trust, distribution and experience",
+    "kind": "Industry judgment",
+    "quote": "Yes, but the users still belong to Zelle.",
+    "source": "Original Chinese discussion, 2026-11-17 (topic: Public-chain moats: trust, distribution and experience)",
+    "source_type": "Translated excerpt from original Chinese discussion",
+    "status": "To revisit",
+    "body": "I think ETH, BNB and Solana have different moats.\n\nETH is about trust. Trust takes time to build.\n\nBNB is about access to users. That gateway is backed by an existing user base.\n\nSolana is about user experience. But competitors have a chance to catch up on advantages such as speed and cost.\n\nWhat really matters for Solana is whether it can use the window in which institutions are choosing networks to turn its performance into capital, liquidity and network effects.\n\nAn institution serving customers through a chain does not mean those customers belong to the chain. The value of the user gateway and the underlying network should not be confused.",
+    "quote_original": "是的，不过用户还是属于Zelle。",
+    "language": "en",
+    "illustration": "assets/illustrations/en/2026-11-17-23.svg",
+    "illustration_alt": "Three conceptual moats: ETH trust, BNB user access, Solana experience.",
+    "illustration_kind": "framework",
+    "illustration_after": 4
   },
   {
     "id": "2026-11-21-03",
@@ -338,6 +422,34 @@
     "illustration_kind": "satire",
     "illustration_after": 4,
     "quote_original": "你只要是觉得我跟你对话，这件事一直你觉得值得写的，你就是去做就好了。",
+    "language": "en"
+  },
+  {
+    "id": "2026-12-17-24",
+    "date": "2026-12-17",
+    "topic": "Business & Entrepreneurship",
+    "title": "How can you tell when an industry is near a bottom?",
+    "kind": "Industry observation",
+    "quote": "No matter how much further it falls, hardly anyone cares anymore.",
+    "source": "Original Chinese discussion, 2026-12-17 (topic: How can you tell when an industry is near a bottom?)",
+    "source_type": "Translated excerpt from original Chinese discussion",
+    "status": "To revisit",
+    "body": "I think one noticeable sign that an industry is near a bottom is that hardly anyone cares how much further it falls.\n\nContent creators used to talk about the industry every day. Now fewer people post about it. Falling prices are no longer a hot topic, and attention has moved elsewhere.\n\nCompared with AI today, I think crypto is no longer an emerging industry. It is entering a more mature phase in which participants compete for existing demand.\n\nI believe crypto has a future, but long-term opportunities may become more concentrated in leading assets. Opportunities for ordinary people to make money may shrink while AI continues to produce new ones.\n\nAn industry losing attention does not mean its asset prices have necessarily bottomed. Industry maturity and a cyclical bottom are not the same thing.",
+    "quote_original": "它再跌多少，基本上也没有人关心了。",
+    "language": "en"
+  },
+  {
+    "id": "2026-12-17-25",
+    "date": "2026-12-17",
+    "topic": "Business & Entrepreneurship",
+    "title": "Could AI tokens eventually be sold through livestreams?",
+    "kind": "Open question",
+    "quote": "I wonder whether people will eventually sell tokens through livestreams, just like livestream shopping.",
+    "source": "Original Chinese discussion, 2026-12-17 (topic: Could AI tokens eventually be sold through livestreams?)",
+    "source_type": "Translated excerpt from original Chinese discussion",
+    "status": "Open question",
+    "body": "I wonder whether people will eventually sell AI tokens through livestreams, just like livestream shopping.\n\nIf AI tokens gradually become something ordinary people and businesses consume every day, will the way they are sold become more like the way ordinary goods are sold?\n\nLivestream sellers used to sell physical goods. Could people eventually demonstrate what AI can do on a livestream and sell usage credits or services alongside it?\n\nI do not have a conclusion yet. I simply think token distribution is worth watching.",
+    "quote_original": "不知道以后会不会像直播带货一样，直播卖token",
     "language": "en"
   }
 ]

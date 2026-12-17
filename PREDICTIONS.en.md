@@ -12,6 +12,14 @@ These are ideas and observations recorded on December 17, 2026, for future refer
 
 Once agents are widespread, making money purely from speed and public information should get harder. Can ordinary people using the same tools still sustain an edge?
 
+### 2026-10-30 · [On-chain finance needs assets with different functions](archives/en/2026-10.md#2026-10-30-21)
+
+Tokenized Treasuries could become an important form of on-chain collateral. Watch actual collateral composition in lending and collateral markets. Growth in outstanding Treasury tokens without sustained collateral use, or use largely limited to holding and redemption, would weaken this judgment.
+
+### 2026-11-11 · [ETH's value may shift from gas to reserves and collateral](archives/en/2026-11.md#2026-11-11-22)
+
+ETH's long-term value may come increasingly from demand for reserves and collateral rather than gas alone. If on-chain assets and financial activity grow without corresponding demand to hold ETH or use it as collateral, or new collateral demand largely goes to other assets, the thesis is challenged.
+
 ### 2026-11-16 · [Bringing institutions on-chain is about expanding distribution](archives/en/2026-11.md#2026-11-16-02)
 
 What matters to me is whether tokenization reaches new buyers and improves trading and settlement. Balance growth alone does not tell us much.

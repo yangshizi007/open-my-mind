@@ -14,9 +14,9 @@ Jimmy’s public thinking journal on AI, robotics, on-chain finance, investing a
 
 ## Monthly archive overview
 
-- **[December 2026](archives/en/2026-12.md)** · 10 articles — AI tools and emerging business opportunities, on-chain finance, robotics data, a framework for complex industries, and the practice of maintaining this archive.
-- **[November 2026](archives/en/2026-11.md)** · 5 articles — Institutional tokenization and cross-border settlement, originality and independent judgment in the age of AI, and the launch of this archive.
-- **[October 2026](archives/en/2026-10.md)** · 1 article — Agent-driven trading and the lasting value of ordinary people.
+- **[December 2026](archives/en/2026-12.md)** · 12 articles — AI tools and emerging business opportunities, industry cycles, on-chain finance, robotics data and research methods.
+- **[November 2026](archives/en/2026-11.md)** · 7 articles — Institutional tokenization, cross-border settlement, chain moats, ETH value capture, originality and independent judgment.
+- **[October 2026](archives/en/2026-10.md)** · 4 articles — Agent-driven trading, user gateways, order flow and the functions of on-chain finance.
 
 ## Featured thoughts
 
@@ -58,6 +58,8 @@ Exporting tokens may accelerate the development of real-world assets (RWA), rath
 
 ### December 2026 · [Full archive](archives/en/2026-12.md)
 
+- `12-17` [Could AI tokens eventually be sold through livestreams?](archives/en/2026-12.md#2026-12-17-25)
+- `12-17` [How can you tell when an industry is near a bottom?](archives/en/2026-12.md#2026-12-17-24)
 - `12-17` [Maintaining a personal cognition archive over time](archives/en/2026-12.md#2026-12-17-16)
 - `12-17` [Turning a real need into an open-source tool](archives/en/2026-12.md#2026-12-17-15)
 - `12-16` [Exporting tokens could accelerate real-world asset adoption](archives/en/2026-12.md#2026-12-16-14)
@@ -75,11 +77,16 @@ Exporting tokens may accelerate the development of real-world assets (RWA), rath
 - `11-23` [Original creators may face a new cost of proving authenticity](archives/en/2026-11.md#2026-11-23-05)
 - `11-23` [Stablecoins could change cross-border settlement](archives/en/2026-11.md#2026-11-23-04)
 - `11-21` [Do not hand your judgment over to AI](archives/en/2026-11.md#2026-11-21-03)
+- `11-17` [Public-chain moats: trust, distribution and experience](archives/en/2026-11.md#2026-11-17-23)
 - `11-16` [Bringing institutions on-chain is about expanding distribution](archives/en/2026-11.md#2026-11-16-02)
+- `11-11` [ETH's value may shift from gas to reserves and collateral](archives/en/2026-11.md#2026-11-11-22)
 
 ### October 2026 · [Full archive](archives/en/2026-10.md)
 
+- `10-30` [On-chain finance needs assets with different functions](archives/en/2026-10.md#2026-10-30-21)
 - `10-28` [What will ordinary people still have to offer when agents trade?](archives/en/2026-10.md#2026-10-28-01)
+- `10-23` [Uniswap's risk may be losing control of the order-flow gateway](archives/en/2026-10.md#2026-10-23-20)
+- `10-23` [Making the chain less visible may matter more than making it faster](archives/en/2026-10.md#2026-10-23-19)
 
 ---
 
@@ -97,12 +104,17 @@ Exporting tokens may accelerate the development of real-world assets (RWA), rath
 </details>
 
 <details>
-<summary><b>On-chain Finance</b> · 4 articles</summary>
+<summary><b>On-chain Finance</b> · 9 articles</summary>
 
 - [Exporting tokens could accelerate real-world asset adoption](archives/en/2026-12.md#2026-12-16-14)
 - [The migration of airdrop hunters is a cycle signal](archives/en/2026-12.md#2026-12-11-17)
 - [Stablecoins could change cross-border settlement](archives/en/2026-11.md#2026-11-23-04)
+- [Public-chain moats: trust, distribution and experience](archives/en/2026-11.md#2026-11-17-23)
 - [Bringing institutions on-chain is about expanding distribution](archives/en/2026-11.md#2026-11-16-02)
+- [ETH's value may shift from gas to reserves and collateral](archives/en/2026-11.md#2026-11-11-22)
+- [On-chain finance needs assets with different functions](archives/en/2026-10.md#2026-10-30-21)
+- [Uniswap's risk may be losing control of the order-flow gateway](archives/en/2026-10.md#2026-10-23-20)
+- [Making the chain less visible may matter more than making it faster](archives/en/2026-10.md#2026-10-23-19)
 
 </details>
 
@@ -124,8 +136,10 @@ Exporting tokens may accelerate the development of real-world assets (RWA), rath
 </details>
 
 <details>
-<summary><b>Business & Entrepreneurship</b> · 2 articles</summary>
+<summary><b>Business & Entrepreneurship</b> · 4 articles</summary>
 
+- [Could AI tokens eventually be sold through livestreams?](archives/en/2026-12.md#2026-12-17-25)
+- [How can you tell when an industry is near a bottom?](archives/en/2026-12.md#2026-12-17-24)
 - [Turning a real need into an open-source tool](archives/en/2026-12.md#2026-12-17-15)
 - [Arbitrage opportunities for ordinary people shrink as markets mature](archives/en/2026-12.md#2026-12-15-12)
 
