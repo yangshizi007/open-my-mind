@@ -35,6 +35,7 @@
 
 ## 搜索与传播
 
+- 保留两种 README 的首屏简介、置顶月份档案、按读者问题组织的「第一次来，从这里读 / Start here」入口和自然的 Star / Issue 交流邀请；每次更新检查推荐文章链接，保留三篇图文精选与完整索引。封面置于快速阅读入口之后，避免首次访问只能看到图片。
 - 保留两种 README 的清晰页面标题、简短自然的项目介绍、月份与主题索引；网页的 title、description、Open Graph、X 分享卡片及语言切换 metadata 同步维护。不堆砌关键词、不伪造流量或 Star。
 - 仓库 About 的推荐 Topics（在 GitHub 仓库管理中设置，不等于正文关键词）：`digital-garden`、`open-notebook`、`learning-in-public`、`personal-knowledge-management`、`knowledge-base`、`critical-thinking`、`mental-models`、`decision-making`、`forecasting`、`ai-agents`、`robotics`、`stablecoins`、`rwa`、`investing`、`entrepreneurship`、`bilingual`。选择与实际内容相关的标签，不为热度添加无关主题。
 - 尚未配置公开网页地址时，不预设不存在的 canonical URL 或 sitemap。若以后启用独立网站，使用实际公开地址维护 canonical、语言版本链接及 sitemap。

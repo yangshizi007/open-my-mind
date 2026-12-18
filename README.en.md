@@ -1,22 +1,32 @@
 [简体中文](README.md) | **English**
 
-<p align="center">
-  <img src="assets/cover.webp" alt="OPEN MY MIND · Jimmy" width="100%">
-</p>
-
 # Open My Mind
 
-[Monthly archives](#monthly-archive-overview) · [Timeline](#cognition-timeline) · [Topics](#topic-index) · [Judgments & revisions](PREDICTIONS.en.md) · [X · 加密刘](https://x.com/jiamiliu007)
+[Start here](#start-here) · [Monthly archives](#monthly-archive-overview) · [Timeline](#cognition-timeline) · [Topics](#topic-index) · [Judgments & revisions](PREDICTIONS.en.md) · [X · 加密刘](https://x.com/jiamiliu007)
 
 > I want to leave a complete record of how I understand a changing world. Not to prove that I am right, but to see how my thinking evolves, step by step.
 
-Jimmy’s public thinking journal on AI, robotics, on-chain finance, investing and entrepreneurship. Original judgments, new evidence and revisions, preserved over time.
+Jimmy’s public thinking journal on AI agents, robotics and physical-world data, stablecoins, real-world assets (RWA), investing and entrepreneurship. Follow dated ideas, their reasoning and subsequent revisions—not just the latest opinion.
+
+If you are exploring these changes too, start with a few of the articles below. Star the repository if you want to revisit it, or [open an issue](https://github.com/yangshizi007/open-my-mind/issues) to share a counterargument.
 
 ## Monthly archive overview
 
 - **[December 2026](archives/en/2026-12.md)** · 12 articles — AI tools and emerging business opportunities, industry cycles, on-chain finance, robotics data and research methods.
 - **[November 2026](archives/en/2026-11.md)** · 7 articles — Institutional tokenization, cross-border settlement, chain moats, ETH value capture, originality and independent judgment.
 - **[October 2026](archives/en/2026-10.md)** · 4 articles — Agent-driven trading, user gateways, order flow and the functions of on-chain finance.
+
+## Start here
+
+- **AI agent business models and competitive moats** — [The moat of general-purpose agents is shifting](archives/en/2026-12.md#2026-12-16-13)
+- **AI entrepreneurship and industry cycles** — [Arbitrage opportunities shrink as markets mature](archives/en/2026-12.md#2026-12-15-12)
+- **Stablecoins, real-world assets (RWA) and the AI economy** — [Exporting AI tokens could accelerate RWA adoption](archives/en/2026-12.md#2026-12-16-14)
+- **Robotics and valuable physical-world data** — [Physical-world data may become a strategic resource](archives/en/2026-12.md#2026-12-15-11)
+- **Mental models, independent judgment and course correction** — [Six questions for studying changes in an industry](archives/en/2026-12.md#2026-12-14-10) · [Judgments & revisions](PREDICTIONS.en.md)
+
+<p align="center">
+  <img src="assets/cover.webp" alt="OPEN MY MIND · Jimmy" width="100%">
+</p>
 
 ## Featured thoughts
 
@@ -131,7 +141,7 @@ Exporting tokens may accelerate the development of real-world assets (RWA), rath
 </details>
 
 <details>
-<summary><b>Robotics</b> · 1 articles</summary>
+<summary><b>Robotics</b> · 1 article</summary>
 
 - [Physical-world data may become a strategic resource](archives/en/2026-12.md#2026-12-15-11)
 
